@@ -9,36 +9,36 @@ manual, as well as the whole of the code that was written.
 # FEATURES:
 This application has following features:
 *  There are three areas of view
-   1.     Customer
-   2.     Administrator
-   3.     Delivery Employee
+   1.    Customer
+   2.    Administrator
+   3.    Delivery Employee
 *  The user can use the program as either Administrator, Customer or Delivery Employee.
 *  If the user enters the program as a Customer ,he/she will be given two options to choose from:
-   1.     Shop items from the store
-   2.     See history of previous orders 
+   1.    Shop items from the store
+   2.    See history of previous orders 
 *  If customer wants to shop from the store, he/she will have four options to choose from:
-   1.     See Cart
-   2.     Add To Cart
-   3.     Remove From Cart
-   4.     Proceed To Checkout
+   1.    See Cart
+   2.    Add To Cart
+   3.    Remove From Cart
+   4.    Proceed To Checkout
 *  If the user enters the program as an Administrator, he/she will be given four options to choose 
    from:
-   1.     View Notifications
-   2.     View Feedbacks
-   3.     Manage Stock
-   4.     Manage Employees
+   1.    View Notifications
+   2.    View Feedbacks
+   3.    Manage Stock
+   4.    Manage Employees
 *  If administrator wants to manage stock he/she will have three options:
-   1.     View Stock
-   2.     Remove Stock
-   3.     Add Stock
+   1.    View Stock
+   2.    Remove Stock
+   3.    Add Stock
 *  If administrator wants to manage employees he/she will have three options:
-   1.     Show Employees
-   2.     Send Bonus
-   3.     Send Salary
+   1.    Show Employees
+   2.    Send Bonus
+   3.    Send Salary
 *  If the user enters the program as a Delivery Employee, he/she will be given two options to 
    choose from:
-   1.     Inspect Balance
-   2.     See Orders to be Delivered
+   1.    Inspect Balance
+   2.    See Orders to be Delivered
 # PROJECT DETAILS:
    1. The Username for the Administrator is ‘OOP Project’, the Email is ‘OOP@neduet’, and 
       Password is ‘ned’.
